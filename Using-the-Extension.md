@@ -1,50 +1,58 @@
 # Using the Extension
 
-This guide explains the main panels in Grok Auto Retry and shows you how to run smooth sessions from start to finish.
+This guide walks through the Grok Auto Retry control panel so everyday creators can launch sessions, survive moderation blocks, and keep prompts organized.
 
-## 1. Open the Panel
+## Know the Panel Layout
 
-1. Visit [grok.com/imagine](https://grok.com/imagine) and sign in.
-2. The panel slides in on the right. If it does not appear, click the Grok Auto Retry icon in Chrome’s toolbar to inject it.
-3. Drag the edge to resize the panel or use the header toggle to collapse it on smaller screens.
+- **Header bar** – drag the handle to resize, collapse with the chevron, or pop out to fullscreen. Status badges surface retry count, cooldown timers, and active-state pulses.
+- **Prompt Workspace** – compose prompts, import from Grok, export back, save favorites, and browse hover previews for prompt history. Autosave protects in-progress text during refreshes.
+- **Retry Controls** – toggle auto-retry, set the max retries, and choose a video goal. Retry stats highlight remaining attempts and cooldown windows.
+- **Action area** – use **Start Session** to begin retries and **Stop Session** to cancel. Buttons stay visible even when the panel is minimized.
+- **Moderation Diagnostics** – shows which layer blocked the run, offers mitigation tips, and lets you copy the full moderation report for support.
+- **Debug and Results tabs** – switch between live session logs, last session summary charts, and the Global Settings sheet.
 
-## 2. Prompt Workspace
+## Launch Your First Run
 
-- Type or paste your full prompt in the **Prompt Workspace** field.
-- Use **Saved Partials** to store reusable intro/outro snippets.
-- Hover over the **History** list to preview past prompts, then click one to load it instantly.
-- The extension autosaves your current prompt so you do not lose work if the page refreshes.
+1. Open [grok.com/imagine](https://grok.com/imagine) (image route) or [grok.com/imagine/post](https://grok.com/imagine/post) (video route) and sign in.
+2. If the panel does not appear, click the Grok Auto Retry toolbar icon to inject it, then pin the icon for faster access next time.
+3. Paste or type your prompt inside Prompt Workspace and optionally add partials for styles, lighting, or tone.
+4. Toggle **Auto-Retry** on if you want the extension to press Grok’s button automatically after a block.
+5. Set **Max Retries** (common starting point: 5) and a **Video Goal** (number of videos to produce from the same prompt).
+6. Press **Start Session**. Watch the session tracker badge or the tab title to see progress. Grok Auto Retry clicks the site button, restores your prompt, and continues until the goal succeeds or all retries are used.
 
-## 3. Retry Controls
+## Generate Multiple Videos From One Prompt
 
-- **Retry limit** sets how many times the extension will re-run the goal after a moderation block.
-- **Delay between retries** controls the pause (in seconds) before another attempt.
-- **Queue next goal** lets you stack additional prompts; they run automatically after the current run finishes.
-- Click **Run** to start. The session tracker shows which attempt you are on and the next scheduled retry.
+1. Use the **Video Goal** control to choose how many videos you want (1–50).
+2. Grok Auto Retry spaces attempts by eight seconds to respect site cooldowns.
+3. The panel shows progress, for example 2/5 videos generated, and stops automatically when the goal is met or retries run out.
+4. You can lower or raise the goal mid-session; reducing it to the number already created ends the run gracefully.
 
-## 4. Moderation Diagnostics
+## Handle Moderation Blocks
 
-- When a run is blocked, the diagnostics panel highlights the moderation layer that responded.
-- Suggestions help you adjust wording without guessing. Try replacing highlighted phrases or lowering intensity.
-- The **Copy details** button bundles the moderation message and retry history so you can share it with teammates or reports.
+- Review the highlighted moderation layer inside Diagnostics to understand whether content, length, or rate limiting triggered the block.
+- Use the suggested wording tweaks or remove high-risk phrases before the next attempt.
+- Increase the retry delay or lower the retry limit if Grok signals rate limiting.
+- Click **Copy details** when reporting issues; the bundle includes moderation text, retry history, and timing data for support teams.
 
-## 5. Global Settings
+## Save, Reuse, and Share Prompts
 
-- Open **Global Settings** to apply defaults across every Imagine session.
-- Configure retry caps, default delays, panel open state, and logging preferences.
-- Enabling **Sync across Chrome profiles** reuses the same settings anywhere you sign in with Chrome Sync.
-- Turn on **Debug logging** before you reproduce an issue you plan to report.
+- Select **Save prompt** to store reusable copy. Rename or delete items from the Saved list without leaving the page.
+- Hover history entries to preview text and inject with one click. Use the search bar to filter by keyword when the list gets long.
+- Maintain a library of partials (stylistic intros, camera moves, etc.) for quick composition. Partials are categorized so you can blend multiple modifiers safely.
+- Export your prompt set when collaborating; teammates can import the file through the Prompt Workspace menu.
 
-## 6. Keyboard and Layout Tips
+## Global Settings Essentials
 
-- Press `Esc` to dismiss modals inside the panel quickly.
-- Use the arrow buttons in the Prompt Workspace history to cycle through recent prompts without touching your mouse.
-- On laptops, collapse the panel when you only need the retry engine; the extension keeps running in the background.
+- **Retry defaults** – choose how many retries and what delay new sessions start with.
+- **Cooldown behavior** – enable Respect cooldowns to let Grok recover before another attempt; ideal for bursty workloads.
+- **Sync and storage** – keep Local Storage for isolated sessions or enable Chrome Sync to mirror prompts and settings across profiles.
+- **Debug logging** – switch on ahead of reproducing bugs; switch off when you are finished to minimize noise.
 
-## 7. Cleaning Up After a Session
+## Stay Efficient
 
-1. Stop the queue with **Cancel run** if you no longer need remaining goals.
-2. Clear sensitive prompts by opening **Prompt Workspace → History → Clear history**.
-3. Toggle off **Debug logging** once you finish collecting details.
+- Press Esc to close modal dialogs quickly inside the panel.
+- Use arrow controls in history to cycle through recent prompts without touching your mouse.
+- Collapse the panel when screen space is tight; retries continue in the background.
+- Clear sensitive prompts from History or Saved lists after sessions to keep your workspace tidy.
 
-Ready for more? See [Troubleshooting & FAQ](Troubleshooting-and-FAQ.md) for help with edge cases.
+Need more help? Visit [Troubleshooting & FAQ](Troubleshooting-and-FAQ.md) for targeted fixes and diagnostic steps.
